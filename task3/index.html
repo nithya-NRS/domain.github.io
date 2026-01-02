@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>portfile</title>
+  <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div id="header">
+        <div class="container">
+<nav><img src="LOGO.jpg" class="logo" width="100px" height="100px">
+<ul>
+    <li><a href="#">home</a></li>
+    <li><a href="#">About</a></li>
+    
+
+</ul></nav>
+<div class="header-text">
+    <p><center>frontend developer</p></center>
+    <center>
+    <h1>Hi, I'm <span>Nithya sri</span><br>from india</h1></center>
+</div>
+<!-- ------------about------------------ -->
+<div id="about"></div>
+            <div class="about-col-2"></div>
+            <center><h1 class="sub-title">About me</h1></center>
+            <p>I am a second-year B.Sc. Computer Science student, and this is my first step into the world of frontend development. Although I am new to this field, I am eager to learn and excited to build creative and user-friendly websites. This project is my first hands-on experience, and I'm using it as an opportunity to apply what I've learned so far in HTML, CSS, and JavaScript. I am passionate about exploring how websites are designed and how users interact with them. As I continue my studies, I aim to grow my skills, take on new challenges, and become a capable and confident frontend developer.
+</p>
+
+            <div class="tab-titles">
+                <p class="tab-links active-link" onclick="opentab('soft skills')"> Soft skills</p>
+                <p class="tab-links active-link" onclick="opentab('Certificate')">Certificate</p>
+                <p class="tab-links active-link" onclick="opentab('Education')">Education</p>
+            </div>
+        <div class="tab-contents active active-tab" id="soft skills">
+            <ul>
+                <li><span>Team work</span></li>
+                <li><span>Good communication</span></li>
+                <li><span>Hard working</span></li>
+                <li><span>Good listener</span></li>
+            </ul>
+        </div>
+        <div class="tab-contents" id="Certificate">
+            <ul>
+                <li><span>N+ and comp security</span></li>
+                <li><span>IT specialists python</span></li>
+                
+            </ul>
+        </div>
+        <div class="tab-contents" id="Education">
+            <ul>
+                <li><span>2024: Subbalaskshim laskmipathy college of science</span></li>
+               
+            </ul>
+        </div>
+     </div>
+            </div>
+         </div>
+         <script>
+            var tablinks = document.getElementsByClassName("tab-links");
+            var tabcontents = document.getElementsByClassName("tab-contents");
+ 
+         function opentab(tabname){
+    for( let tablink of tablinks){
+        tablink.classList.remove("active-link");
+    }
+        for(let tabcontent of tabcontents){
+        tabcontent.classList.remove("active-tab");
+    }
+    event.currentTarget.classList.add("active-link");
+    document.getElementById(tabname).classList.add("active-tab");
+}
+          </script>
+</body>
+  </html>
